@@ -1,0 +1,87 @@
+{
+  "dataset_version": "0.1.0",
+  "source": {
+    "kind": "mt5",
+    "terminal_path": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+    "server": "MetaQuotes-Demo",
+    "account_note": "demo 5057904632 (hedging)",
+    "forbidden_path_terms": [
+      "Stock",
+      "Crypto",
+      "Futures"
+    ]
+  },
+  "symbols": [
+    "EURUSD",
+    "GBPUSD",
+    "AUDUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDCAD",
+    "USDJPY",
+    "EURJPY",
+    "XAUUSD"
+  ],
+  "analysis_only": [],
+  "unavailable": {
+    "DXY": "MetaQuotes-Demo has no dollar index. The prefix match DXYN is The Dixie Group Inc (Nasdaq stock) and is rejected by the path filter. Synthetic USDX basket deferred to Phase 3."
+  },
+  "timeframes": {
+    "M15": 15,
+    "H1": 16385,
+    "H4": 16388,
+    "D1": 16408
+  },
+  "primary_timeframe": "M15",
+  "range": {
+    "start": "2019-01-01",
+    "end": "2026-09-30"
+  },
+  "data_root": "research/data",
+  "align": {
+    "gap_tolerance": 2,
+    "max_nan_ratio": 0.3
+  },
+  "qa": {
+    "min_coverage": 0.98,
+    "drop_below": 0.95,
+    "max_gap_bars": 3,
+    "jump_sigma": 8.0,
+    "max_jump_ratio": 0.002
+  },
+  "correlation": {
+    "windows": [
+      50,
+      100,
+      200,
+      500
+    ],
+    "primary_window": 200,
+    "min_obs": 200
+  },
+  "split": {
+    "in_sample": [
+      "2019-01-01",
+      "2024-06-30"
+    ],
+    "validation": [
+      "2024-07-01",
+      "2025-06-30"
+    ],
+    "test_locked": [
+      "2025-07-01",
+      "2026-09-30"
+    ]
+  },
+  "h5": {
+    "timeframe": "D1",
+    "fast_ma": 20,
+    "slow_ma": 100,
+    "atr_period": 14,
+    "stop_atr": 2.0,
+    "risk_per_trade": 0.005,
+    "corr_window": 200,
+    "corr_refresh_bars": 96,
+    "fixed_risk": 0.01
+  }
+}

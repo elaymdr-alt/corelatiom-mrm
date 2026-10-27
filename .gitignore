@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Research data — regenerable from the broker in one command.
+# The artefact that matters is research/data/_meta/manifest.json (hashes + ranges).
+research/data/1-raw/
+research/data/2-staging/
+research/data/3-curated/
+research/data/4-features/
+
+# MQL5 build artefacts (the real binaries live in the terminal data folder)
+MQL5/_compile.log
+*.ex5
+*.compile.log
+
+# Scratch
+*.log.tmp
+reports/_*.log
