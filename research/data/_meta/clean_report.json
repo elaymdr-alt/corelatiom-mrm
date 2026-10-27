@@ -1,0 +1,110 @@
+{
+  "EURUSD_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 0,
+    "zero_volume_flagged": 0,
+    "short_gaps": 2,
+    "structural_gaps": 411,
+    "rows_in": 12053,
+    "rows_out": 12053,
+    "sigma_returns": 0.0012144885150386115
+  },
+  "GBPUSD_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 2,
+    "zero_volume_flagged": 0,
+    "short_gaps": 2,
+    "structural_gaps": 411,
+    "rows_in": 12053,
+    "rows_out": 12053,
+    "sigma_returns": 0.0014524580905238933
+  },
+  "AUDUSD_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 0,
+    "zero_volume_flagged": 0,
+    "short_gaps": 2,
+    "structural_gaps": 411,
+    "rows_in": 12054,
+    "rows_out": 12054,
+    "sigma_returns": 0.0019355463668789144
+  },
+  "NZDUSD_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 0,
+    "zero_volume_flagged": 0,
+    "short_gaps": 3,
+    "structural_gaps": 410,
+    "rows_in": 12055,
+    "rows_out": 12055,
+    "sigma_returns": 0.002034277782443684
+  },
+  "USDCHF_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 0,
+    "zero_volume_flagged": 0,
+    "short_gaps": 2,
+    "structural_gaps": 411,
+    "rows_in": 12053,
+    "rows_out": 12053,
+    "sigma_returns": 0.0013276051644516855
+  },
+  "USDCAD_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 1,
+    "zero_volume_flagged": 0,
+    "short_gaps": 2,
+    "structural_gaps": 411,
+    "rows_in": 12053,
+    "rows_out": 12053,
+    "sigma_returns": 0.0011418755027779429
+  },
+  "USDJPY_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 0,
+    "zero_volume_flagged": 0,
+    "short_gaps": 2,
+    "structural_gaps": 411,
+    "rows_in": 12054,
+    "rows_out": 12054,
+    "sigma_returns": 0.0013961936626003197
+  },
+  "EURJPY_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 0,
+    "zero_volume_flagged": 0,
+    "short_gaps": 2,
+    "structural_gaps": 411,
+    "rows_in": 12053,
+    "rows_out": 12053,
+    "sigma_returns": 0.0014577007342696905
+  },
+  "XAUUSD_H4": {
+    "duplicates_removed": 0,
+    "invalid_price_removed": 0,
+    "weekend_removed": 0,
+    "jumps_flagged": 4,
+    "zero_volume_flagged": 0,
+    "short_gaps": 18,
+    "structural_gaps": 410,
+    "rows_in": 11971,
+    "rows_out": 11971,
+    "sigma_returns": 0.002703289032335931
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "EURUSD": {
+    "point": 1e-05,
+    "digits": 5,
+    "spread_points": 0,
+    "contract": 100000.0,
+    "tick_value": 1.0
+  },
+  "GBPUSD": {
+    "point": 1e-05,
+    "digits": 5,
+    "spread_points": 1,
+    "contract": 100000.0,
+    "tick_value": 1.0
+  },
+  "AUDUSD": {
+    "point": 1e-05,
+    "digits": 5,
+    "spread_points": 0,
+    "contract": 100000.0,
+    "tick_value": 1.0
+  },
+  "NZDUSD": {
+    "point": 1e-05,
+    "digits": 5,
+    "spread_points": 1,
+    "contract": 100000.0,
+    "tick_value": 1.0
+  },
+  "USDCHF": {
+    "point": 1e-05,
+    "digits": 5,
+    "spread_points": 2,
+    "contract": 100000.0,
+    "tick_value": 1.2082985947487346
+  },
+  "USDCAD": {
+    "point": 1e-05,
+    "digits": 5,
+    "spread_points": 1,
+    "contract": 100000.0,
+    "tick_value": 0.7135568669145089
+  },
+  "USDJPY": {
+    "point": 0.001,
+    "digits": 3,
+    "spread_points": 1,
+    "contract": 100000.0,
+    "tick_value": 0.6347876317977821
+  },
+  "EURJPY": {
+    "point": 0.001,
+    "digits": 3,
+    "spread_points": 4,
+    "contract": 100000.0,
+    "tick_value": 0.6347876317977821
+  },
+  "XAUUSD": {
+    "point": 0.01,
+    "digits": 2,
+    "spread_points": 42,
+    "contract": 100.0,
+    "tick_value": 0.1
+  }
+}

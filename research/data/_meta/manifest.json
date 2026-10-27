@@ -1,0 +1,147 @@
+{
+  "dataset_version": "0.1.0",
+  "created_utc": "2026-10-27T01:15:25Z",
+  "source": {
+    "kind": "mt5",
+    "terminal_path": "C:\\Program Files\\MetaTrader 5\\terminal64.exe",
+    "server": "MetaQuotes-Demo",
+    "account_note": "demo 5057904632 (hedging)",
+    "forbidden_path_terms": [
+      "Stock",
+      "Crypto",
+      "Futures"
+    ]
+  },
+  "range": {
+    "start": "2019-01-01",
+    "end": "2026-09-30"
+  },
+  "split": {
+    "in_sample": [
+      "2019-01-01",
+      "2024-06-30"
+    ],
+    "validation": [
+      "2024-07-01",
+      "2025-06-30"
+    ],
+    "test_locked": [
+      "2025-07-01",
+      "2026-09-30"
+    ]
+  },
+  "align": {
+    "gap_tolerance": 2,
+    "max_nan_ratio": 0.3
+  },
+  "files": [
+    {
+      "path": "research/data/3-curated/panel_M15.parquet",
+      "timeframe": "M15",
+      "rows": 98181,
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "AUDUSD",
+        "NZDUSD",
+        "USDCHF",
+        "USDCAD",
+        "USDJPY",
+        "EURJPY",
+        "XAUUSD"
+      ],
+      "fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "tick_volume",
+        "spread"
+      ],
+      "first_bar_utc": "2022-10-17 09:15:00+00:00",
+      "last_bar_utc": "2026-09-29 21:00:00+00:00",
+      "sha256": "1a21c59a70803e25db11c71204ef1e28a459be2381babcd60b849419c14509f8"
+    },
+    {
+      "path": "research/data/3-curated/panel_H1.parquet",
+      "timeframe": "H1",
+      "rows": 48148,
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "AUDUSD",
+        "NZDUSD",
+        "USDCHF",
+        "USDCAD",
+        "USDJPY",
+        "EURJPY",
+        "XAUUSD"
+      ],
+      "fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "tick_volume",
+        "spread"
+      ],
+      "first_bar_utc": "2019-01-02 04:00:00+00:00",
+      "last_bar_utc": "2026-09-29 21:00:00+00:00",
+      "sha256": "bc24ebb1d61248d4942fd34ada0b8e54dde6919205e1099c50eaeb22bd3d7b9f"
+    },
+    {
+      "path": "research/data/3-curated/panel_H4.parquet",
+      "timeframe": "H4",
+      "rows": 12058,
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "AUDUSD",
+        "NZDUSD",
+        "USDCHF",
+        "USDCAD",
+        "USDJPY",
+        "EURJPY",
+        "XAUUSD"
+      ],
+      "fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "tick_volume",
+        "spread"
+      ],
+      "first_bar_utc": "2019-01-02 02:00:00+00:00",
+      "last_bar_utc": "2026-09-29 21:00:00+00:00",
+      "sha256": "a1d8165294bdaf0a75ca9c9652f07d7dd5d0cbc8f0610cdfad4dc3c67f5a3772"
+    },
+    {
+      "path": "research/data/3-curated/panel_D1.parquet",
+      "timeframe": "D1",
+      "rows": 2014,
+      "symbols": [
+        "EURUSD",
+        "GBPUSD",
+        "AUDUSD",
+        "NZDUSD",
+        "USDCHF",
+        "USDCAD",
+        "USDJPY",
+        "EURJPY",
+        "XAUUSD"
+      ],
+      "fields": [
+        "open",
+        "high",
+        "low",
+        "close",
+        "tick_volume",
+        "spread"
+      ],
+      "first_bar_utc": "2019-01-01 22:00:00+00:00",
+      "last_bar_utc": "2026-09-29 21:00:00+00:00",
+      "sha256": "3a52b09f30b651efd0a94f09eb6f3a28571b37cb6aba5fa27f664ae86b97c865"
+    }
+  ]
+}
